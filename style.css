@@ -1,0 +1,98 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+  text-align: center;
+  width: 90%;
+  max-width: 350px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+h1 {
+  color: #ff4d6d;
+}
+
+.buttons {
+  margin-top: 25px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+button {
+  border: none;
+  padding: 14px 22px;
+  font-size: 18px;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+.btn-sim {
+  background: linear-gradient(135deg, #ff4d6d, #ff758c);
+  color: white;
+  box-shadow: 0 10px 20px rgba(255,77,109,0.4);
+}
+
+.btn-nao {
+  background: #ddd;
+  color: #333;
+  position: absolute;
+}
+
+  .heart {
+      position: absolute;
+      color: white;
+      font-size: 20px;
+      animation: float 5s linear infinite;
+      opacity: 0.8;
+    }
+
+       @keyframes float {
+      0% {
+        transform: translateY(100vh);
+        opacity: 0;
+      }
+      10% {
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(-10vh);
+        opacity: 0;
+      }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.8); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+   #musicIcon {
+  position: fixed;
+  top: 12px;
+  right: 12px;
+  font-size: 22px;
+  cursor: pointer;
+  opacity: 0.25;
+  transition: 0.3s;
+  user-select: none;
+  z-index: 999;
+}
+
+#musicIcon:hover {
+  opacity: 0.7;
+  transform: scale(1.1);
+}
